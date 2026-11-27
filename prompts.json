@@ -1,0 +1,56 @@
+[
+  {
+    "id": "ceramic-coffee",
+    "title": "Morning coffee macro",
+    "category": "Product / macro",
+    "status": "untested-template",
+    "prompt": "A thin stream of coffee pours into a handmade ceramic cup on a walnut table. Steam rises into soft morning window light. The camera makes a slow forward move, keeping the rim and the falling coffee in focus. Warm natural colors, shallow depth of field, one continuous shot.",
+    "shot_plan": "Start with the empty cup, show one controlled pour, finish on rising steam.",
+    "variation": "Change the cup material or the lighting, one at a time."
+  },
+  {
+    "id": "night-tram",
+    "title": "Night tram reflections",
+    "category": "Urban / tracking",
+    "status": "untested-template",
+    "prompt": "A yellow tram moves slowly along a rain-soaked city street at blue hour. The camera tracks parallel to the tram at sidewalk height. Warm cabin lights reflect across the wet pavement as a few pedestrians wait beneath an awning. Natural movement, restrained cinematic contrast, a single continuous shot.",
+    "shot_plan": "Maintain one tram and one tracking direction throughout the shot.",
+    "variation": "Replace the tracking move with a locked wide shot."
+  },
+  {
+    "id": "paper-garden",
+    "title": "Paper garden unfolding",
+    "category": "Animation / craft",
+    "status": "untested-template",
+    "prompt": "A folded green paper leaf slowly opens on a cream-colored tabletop, revealing a tiny coral paper flower. A gentle overhead camera move follows the unfolding shape. Visible paper fibers, soft studio shadows, handcrafted stop-motion style. The background stays simple and the flower remains centered.",
+    "shot_plan": "Begin with a folded shape and reveal a single flower.",
+    "variation": "Try a locked camera before adding movement."
+  },
+  {
+    "id": "forest-path",
+    "title": "Forest light reveal",
+    "category": "Landscape / camera",
+    "status": "untested-template",
+    "prompt": "The camera glides slowly forward along a narrow forest path at sunrise. Ferns sway gently in the foreground while thin mist drifts between tall trees. A patch of warm sunlight becomes visible around the bend. Realistic scale, natural greens, soft atmospheric light, one continuous forward move.",
+    "shot_plan": "Keep the forward motion gradual and the path readable.",
+    "variation": "Change only the weather to compare atmosphere."
+  },
+  {
+    "id": "portrait-turn",
+    "title": "Quiet portrait turn",
+    "category": "Image to video / character",
+    "status": "untested-template",
+    "prompt": "The subject slowly turns toward the camera, pauses, and gives a subtle smile. A light breeze moves a few strands of hair. The camera remains still. Soft daylight and natural facial movement.",
+    "shot_plan": "Use your own clear portrait as the starting image. Observe whether identity remains consistent.",
+    "variation": "Test a smaller head turn if facial features drift."
+  },
+  {
+    "id": "reading-lamp",
+    "title": "Reading lamp light study",
+    "category": "Image to video / interior",
+    "status": "untested-template",
+    "prompt": "The reading lamp gradually brightens, casting a warm pool of light across the open book. The curtain moves slightly in the background. The camera gently pushes toward the lamp and book. The furniture remains stationary.",
+    "shot_plan": "Use a room reference image with one visible lamp and simple geometry.",
+    "variation": "Keep the camera locked while testing the light change."
+  }
+]
